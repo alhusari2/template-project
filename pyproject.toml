@@ -1,0 +1,78 @@
+[project]
+name = "backend-template"
+version = "1.0.0"
+description = "Simple but powerful FastAPI backend template"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    # Core Framework
+    "fastapi",
+    "uvicorn",
+    "gunicorn",
+    "starlette",
+    "pydantic",
+    "pydantic-settings",
+
+    # Database
+    "sqlalchemy",
+    "asyncpg",
+    "psycopg2-binary",
+    "alembic",
+
+    # Redis
+    "redis",
+    "fastapi-limiter",
+
+    # Security
+    "python-jose",
+    "python-dotenv",
+
+    # Scheduler
+    "apscheduler",
+
+    # CLI Tools
+    "invoke",
+    "tqdm",
+
+    # HTTP Client
+    "requests",
+
+    # Utilities
+    "typing-extensions",
+]
+
+[project.optional-dependencies]
+genai = [
+    "langchain",
+    "langchain-core",
+    "langchain-google-vertexai",
+    "langchain-openai",
+    "langchain-aws",
+    "langgraph",
+    "google-auth",
+]
+monitoring = [
+    "elastic-apm",
+]
+mongodb = [
+    "pymongo",
+]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+asyncio_mode = "auto"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-asyncio",
+]

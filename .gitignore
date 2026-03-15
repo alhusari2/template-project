@@ -1,0 +1,36 @@
+# Environment
+.env
+.venv
+venv/
+env/
+
+# UV
+.python-version
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Migrations versions (generated)
+migrations/
+
+# Docker
+*.log
+
+# Test
+.pytest_cache/
+htmlcov/
+.coverage
